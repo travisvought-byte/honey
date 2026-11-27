@@ -61,13 +61,13 @@ This is a planning checklist, not legal advice. Rules change; check with ODA bef
 - **Honey Bee Health Coalition**: [honeybeehealthcoalition.org](https://honeybeehealthcoalition.org/)
 - **OSU Extension Ag Law Blog, bees**: [farmoffice.osu.edu](https://farmoffice.osu.edu/blog-tags/bees)
 
-## For veterans (to add to the VHG veteran guide)
+## For veterans
 
-Held until each program's own page is read, per the guide's evidence rule:
+Free beekeeping programs for veterans, listed in the [VHG Veteran Resource Guide](https://guide.vethomeguard.org/opportunities/us/):
 
-- **Heroes to Hives** (Michigan Food & Farming Systems, with MSU Extension). Free nine-month beekeeping training for veterans, reservists, active duty and National Guard: self-paced online lectures plus hands-on days where a chapter exists. [MSU Extension page](https://www.canr.msu.edu/courses/heroes-to-hives)
-- **Hives for Heroes**. National nonprofit that pairs transitioning veterans with mentors through beekeeping and woodworking.
-- **Farmer Veteran Fellowship Fund** (already in the guide). Grants of $1,000 to $5,000 paid to vendors for one farm item, which can be beekeeping equipment.
+- **[Heroes to Hives](https://guide.vethomeguard.org/opportunities/us/heroes-to-hives.html)**: free nine-module course (50+ hours) built for military families, with a USDA-recognized certificate.
+- **[Hives for Heroes](https://guide.vethomeguard.org/opportunities/us/hives-for-heroes.html)**: free to join; pairs service members, veterans and first responders with a mentor for a year at the hive.
+- **[Farmer Veteran Fellowship Fund](https://guide.vethomeguard.org/opportunities/us/fvc-farmer-veteran-fellowship-fund.html)**: $1,000 to $5,000 paid to vendors for one farm item, which can be beekeeping equipment.
 
 ## Start a hub
 
